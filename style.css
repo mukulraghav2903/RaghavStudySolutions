@@ -234,6 +234,19 @@ body.dark-mode .hamburger {
     }
 }
 
+/* Navbar aur buttons ko upar rakho */
+.navbar {
+    position: relative;
+    z-index: 1000;
+}
+
+#theme-toggle,
+#hamburger,
+.channel-read-btn {
+    position: relative;
+    z-index: 1001;
+    touch-action: manipulation;
+}
 
 /* Smooth Scroll for Links */
 html {
@@ -809,10 +822,12 @@ body.dark-mode .about-text {
     justify-content: center;
     padding: 20px;
     z-index: 2000;
+    pointer-events:none;
 }
 
 .channel-modal.open {
     display: flex;
+    pointer-events:auto;
 }
 
 .channel-modal-box {
