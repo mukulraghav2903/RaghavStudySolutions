@@ -245,7 +245,7 @@ html {
 
 .hero {
     min-height: 100vh;
-    padding: 120px 5% 60px;
+    padding: 100px 5% 60px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -559,7 +559,7 @@ body.dark-mode .trick-tip {
     .hero {
         flex-direction: column;
         text-align: center;
-        padding-top: 110px;
+        padding-top: 90px;
     }
 
     .hero-content h1 {
