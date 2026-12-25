@@ -234,20 +234,6 @@ body.dark-mode .hamburger {
     }
 }
 
-/* Navbar aur buttons ko upar rakho */
-.navbar {
-    position: relative;
-    z-index: 1000;
-}
-
-#theme-toggle,
-#hamburger,
-.channel-read-btn {
-    position: relative;
-    z-index: 1001;
-    touch-action: manipulation;
-}
-
 /* Smooth Scroll for Links */
 html {
     scroll-behavior: smooth;
