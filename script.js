@@ -1,3 +1,8 @@
+window.onerror = function (msg, url, line) {
+    alert("JS Error: " + msg + " (Line " + line + ")");
+};
+document.body.style.borderTop = "8px solid red";
+
 const themeToggle = document.getElementById('theme-toggle');
 const body = document.body;
 const themeIcon = themeToggle.querySelector('i');
